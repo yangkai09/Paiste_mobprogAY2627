@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:paiste_mobprog/constants.dart';
 import 'package:paiste_mobprog/screens/newsfeed_screen.dart';
+import 'package:paiste_mobprog/screens/notification_screen.dart';
+import 'package:paiste_mobprog/screens/profile_screen.dart';
 import 'package:paiste_mobprog/widgets/custom_text.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -33,7 +35,8 @@ class _HomeScreenState extends State<HomeScreen> {
         controller: _pageController,
         children: const <Widget>[
           NewsfeedScreen(),
-          Center(child: Text('Notifications')),
+          NotificationScreen(),
+          ProfileScreen(),
         ],
         onPageChanged: (page) {
           setState(() {
@@ -51,6 +54,7 @@ class _HomeScreenState extends State<HomeScreen> {
             icon: Icon(Icons.notifications),
             label: 'Notifications',
           ),
+          BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile'),
         ],
         selectedItemColor: fbPrimary,
         currentIndex: _selectedIndex,

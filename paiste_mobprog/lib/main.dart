@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:paiste_mobprog/screens/home_screen.dart';
 import 'package:paiste_mobprog/screens/newsfeed_screen.dart';
+import 'package:paiste_mobprog/screens/profile_screen.dart';
 
 void main() => runApp(const RoblesFacebook());
 
@@ -21,6 +22,7 @@ class RoblesFacebook extends StatelessWidget {
           routes: {
             '/newsfeed': (context) => const NewsfeedScreen(),
             '/home': (context) => const HomeScreen(),
+            '/profile': (context) => const ProfileScreen(),
           },
         );
       },
